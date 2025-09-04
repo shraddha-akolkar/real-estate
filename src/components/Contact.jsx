@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { toast } from "react-toastify";
-import { motion } from "motion/react"
+import { motion } from "motion/react";
 
 const Contact = () => {
   const [result, setResult] = useState("");
@@ -32,10 +32,10 @@ const Contact = () => {
 
   return (
     <motion.div
-    initial={{opacity:0,x:-200}}
-      transition={{duration:1}}
-      whileInView={{opacity:1,x:0}}
-      viewport={{once:true}}
+      initial={{ opacity: 0, x: -200 }}
+      transition={{ duration: 1 }}
+      whileInView={{ opacity: 1, x: 0 }}
+      viewport={{ once: true }}
       className="text-center p-6 py-20 lg:px-32 w-full overflow-hidden"
       id="Contact"
     >

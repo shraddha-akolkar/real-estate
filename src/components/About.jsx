@@ -1,14 +1,14 @@
 import React from "react";
 import { assets } from "../assets/assets";
-import { motion } from "motion/react"
+import { motion } from "motion/react";
 
 const About = () => {
   return (
     <motion.div
-    initial={{opacity:0,x:200}}
-      transition={{duration:1.5}}
-      whileInView={{opacity:1,x:0}}
-      viewport={{once:true}}
+      initial={{ opacity: 0, x: 200 }}
+      transition={{ duration: 1.5 }}
+      whileInView={{ opacity: 1, x: 0 }}
+      viewport={{ once: true }}
       className="flex flex-col items-center justify-center container mx-auto p-14 md:px-20 lg:px-32 w-full overflow-hidden"
       id="About"
     >
@@ -51,7 +51,11 @@ const About = () => {
             </div>
           </div>
           <p className="my-10 max-w-lg">
-            Your dream home is more than just bricks and walls — it’s a space where memories are created. For over a decade, we’ve been dedicated to transforming visions into reality with world-class design, sustainable practices, and unmatched craftsmanship. Every project we deliver reflects our passion for excellence and your aspirations.
+            Your dream home is more than just bricks and walls — it’s a space
+            where memories are created. For over a decade, we’ve been dedicated
+            to transforming visions into reality with world-class design,
+            sustainable practices, and unmatched craftsmanship. Every project we
+            deliver reflects our passion for excellence and your aspirations.
           </p>
 
           <button className="bg-blue-600 text-white px-8 py-2 rounded hover:bg-blue-500">
